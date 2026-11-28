@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://api.gumroad.com; img-src 'self' blob: data:; style-src 'self'; worker-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Plate Estimate: photo calorie estimate that runs on your device</title>
+<meta name="description" content="Snap a meal photo and get a rough calorie range. The AI runs in your browser, so the photo never leaves your device. No sign-up. Estimates only, not nutrition advice.">
+<link rel="canonical" href="https://fecklesspleb.github.io/plate-estimate/">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/config.js"></script>
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Plate Estimate</h1>
+  <p class="lede">A rough calorie range from a meal photo. The AI runs inside your browser: your photo is never uploaded, and there's no sign-up.</p>
+</header>
+<main>
+  <p class="disclaimer" id="disclaimer"><strong>Estimate only, not medical or nutrition advice.</strong> A photo can't show portion size, oil, sauces or recipe, so real calories can be well outside the range shown. Don't use this for medical decisions (for example diabetes or medication dosing) or if you have or are recovering from an eating disorder. For exact numbers, weigh your food and check the label. Ask a doctor or registered dietitian for advice.</p>
+
+  <section class="card">
+    <h2>1. Add a photo</h2>
+    <label class="pick">Choose or take a photo
+      <input type="file" id="photo" accept="image/*">
+    </label>
+    <p id="scans-left" class="muted"></p>
+    <img id="preview" alt="Your meal photo (stays on this device)" hidden>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div id="paywall" class="paywall" hidden>
+      <p>Free photo scans reset at midnight on this device. <a class="buy" href="#" hidden>Get unlimited scans</a></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2. Check the dish</h2>
+    <div id="guesses-wrap" hidden><p class="muted">Best guesses from your photo (tap to choose):</p><div id="guesses"></div></div>
+    <label>Dish <select id="dish"></select></label>
+    <p class="muted small">Knows 101 common dishes. One dish per photo works best. Mixed or unknown plates are forced to the nearest of those labels; if the guess looks wrong, pick the dish yourself.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Set the portion</h2>
+    <label>Portion
+      <select id="portion">
+        <option value="small">Small (about 60% of typical)</option>
+        <option value="typical" selected>Typical serving</option>
+        <option value="large">Large (about 150% of typical)</option>
+        <option value="grams">I weighed it (grams)</option>
+      </select>
+    </label>
+    <p id="grams-row" hidden><label>Grams <input id="grams" type="number" min="1" max="4999" inputmode="numeric"></label></p>
+    <div id="estimate" class="estimate" hidden>
+      <p id="est-kcal" class="kcal"></p>
+      <p id="est-basis" class="muted small"></p>
+      <p class="muted small">Estimate, not a measurement.</p>
+    </div>
+    <button id="add" type="button" disabled>Add to today's log</button>
+  </section>
+
+  <section class="card">
+    <h2>Today</h2>
+    <table><thead><tr><th>Time</th><th>Dish</th><th>Portion</th><th>kcal (range)</th></tr></thead><tbody id="log-body"></tbody></table>
+    <p id="log-total"></p>
+    <div id="history" hidden><h3>History</h3><ul id="history-body"></ul></div>
+    <button id="export" type="button" hidden>Export log as CSV</button>
+    <p class="muted small">Your log is kept only in this browser (local storage) and is lost if you clear site data.</p>
+  </section>
+
+  <section class="card" id="pro">
+    <h2>Pro</h2>
+    <p id="pro-active" hidden>Pro is active on this browser: unlimited photo scans, full history and CSV export.</p>
+    <div id="pro-offer">
+      <p>Free: 3 photo scans a day, unlimited picking a dish by hand, and today's log. Pro (one-time payment): unlimited photo scans, history of past days, and CSV export.</p>
+      <p class="muted small">Pro is a supporter / honor-system unlock stored in this browser. It can be bypassed. The free version works without it.</p>
+      <p id="soon" class="muted">Pro isn't on sale yet.</p>
+      <p><a class="buy button" href="#" hidden>Buy Pro on Gumroad</a></p>
+      <div id="licform" hidden>
+        <label>License key <input id="license" type="text" autocomplete="off" spellcheck="false"></label>
+        <button id="unlock" type="button">Unlock</button>
+        <p id="licmsg" class="status" role="status" aria-live="polite"></p>
+        <p class="muted small">Clicking Unlock sends only your key to Gumroad to check it. Nothing else leaves this device.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>The first scan downloads a small image model (about 34 MB) from this site. After that your browser usually keeps it.</li>
+      <li>The model guesses which of 101 common dishes is in the photo. Mixed or unknown plates are forced to the nearest of those 101 labels; if it isn't sure, you can pick the dish yourself. In the model author's test on the Food-101 test set, its first guess was right about 87% of the time. Your photos may differ.</li>
+      <li>The calorie range is an estimate around a typical serving, scaled by the portion you choose. Where we found a match in USDA FoodData Central (FNDDS 2021–2023, public domain), that serving is the starting point; otherwise it is a composite estimate. Plate Estimate is not affiliated with USDA. Restaurant and home recipes vary a lot.</li>
+      <li>No ads, no cookies, no account, no fingerprinting. Optional anonymous counts of free scans and Pro-button clicks (the event name only, no photos or personal data) are off until a counter is configured. See <a href="privacy.html">Privacy</a>.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p class="small">Dish model: pratos-convnext-tiny-food101 (Apache-2.0). Runtime: ONNX Runtime Web (MIT). See <a href="THIRD_PARTY_NOTICES.txt">third-party notices</a>. Plate Estimate is an independent project.</p>
+</footer>
+</body>
+</html>

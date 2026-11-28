@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fecklesspleb.github.io/plate-estimate/sitemap.xml
