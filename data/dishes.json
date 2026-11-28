@@ -1,0 +1,1595 @@
+{
+"note": "Calorie ranges are estimates, not medical or nutrition advice. Where a USDA FoodData Central (FNDDS 2021-2023) match exists, the range is 75–130% of that FDC serving to allow for recipe and cooking variation. Dishes with no close match are marked 'composite estimate'. Plate Estimate is not affiliated with USDA.",
+"dataset": "FNDDS 2021-2023, FoodData Central survey foods, 2024-10-31 release (public domain).",
+"labels": [
+"apple_pie",
+"baby_back_ribs",
+"baklava",
+"beef_carpaccio",
+"beef_tartare",
+"beet_salad",
+"beignets",
+"bibimbap",
+"bread_pudding",
+"breakfast_burrito",
+"bruschetta",
+"caesar_salad",
+"cannoli",
+"caprese_salad",
+"carrot_cake",
+"ceviche",
+"cheesecake",
+"cheese_plate",
+"chicken_curry",
+"chicken_quesadilla",
+"chicken_wings",
+"chocolate_cake",
+"chocolate_mousse",
+"churros",
+"clam_chowder",
+"club_sandwich",
+"crab_cakes",
+"creme_brulee",
+"croque_madame",
+"cup_cakes",
+"deviled_eggs",
+"donuts",
+"dumplings",
+"edamame",
+"eggs_benedict",
+"escargots",
+"falafel",
+"filet_mignon",
+"fish_and_chips",
+"foie_gras",
+"french_fries",
+"french_onion_soup",
+"french_toast",
+"fried_calamari",
+"fried_rice",
+"frozen_yogurt",
+"garlic_bread",
+"gnocchi",
+"greek_salad",
+"grilled_cheese_sandwich",
+"grilled_salmon",
+"guacamole",
+"gyoza",
+"hamburger",
+"hot_and_sour_soup",
+"hot_dog",
+"huevos_rancheros",
+"hummus",
+"ice_cream",
+"lasagna",
+"lobster_bisque",
+"lobster_roll_sandwich",
+"macaroni_and_cheese",
+"macarons",
+"miso_soup",
+"mussels",
+"nachos",
+"omelette",
+"onion_rings",
+"oysters",
+"pad_thai",
+"paella",
+"pancakes",
+"panna_cotta",
+"peking_duck",
+"pho",
+"pizza",
+"pork_chop",
+"poutine",
+"prime_rib",
+"pulled_pork_sandwich",
+"ramen",
+"ravioli",
+"red_velvet_cake",
+"risotto",
+"samosa",
+"sashimi",
+"scallops",
+"seaweed_salad",
+"shrimp_and_grits",
+"spaghetti_bolognese",
+"spaghetti_carbonara",
+"spring_rolls",
+"steak",
+"strawberry_shortcake",
+"sushi",
+"tacos",
+"takoyaki",
+"tiramisu",
+"tuna_tartare",
+"waffles"
+],
+"dishes": {
+"apple_pie": {
+"name": "Apple pie",
+"serving": "1 regular slice (150 g)",
+"grams": 150,
+"kcalLow": 330,
+"kcalHigh": 580,
+"source": {
+"type": "fdc",
+"fdcId": 2707995,
+"description": "Pie, apple",
+"servingBasis": "1 regular slice (150 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 296,
+"kcalServing": 444
+}
+},
+"baby_back_ribs": {
+"name": "Baby back ribs",
+"serving": "6 ribs, bone removed (210 g)",
+"grams": 210,
+"kcalLow": 400,
+"kcalHigh": 690,
+"source": {
+"type": "fdc",
+"fdcId": 2705894,
+"description": "Pork, ribs",
+"servingBasis": "6 ribs, bone removed (210 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 254,
+"kcalServing": 533
+}
+},
+"baklava": {
+"name": "Baklava",
+"serving": "2 pieces (160 g)",
+"grams": 160,
+"kcalLow": 530,
+"kcalHigh": 920,
+"source": {
+"type": "fdc",
+"fdcId": 2708044,
+"description": "Baklava",
+"servingBasis": "2 pieces (160 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 440,
+"kcalServing": 704
+}
+},
+"beef_carpaccio": {
+"name": "Beef carpaccio",
+"serving": "starter plate with oil and parmesan",
+"grams": 120,
+"kcalLow": 200,
+"kcalHigh": 350,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"beef_tartare": {
+"name": "Beef tartare",
+"serving": "typical FDC amount (169 g)",
+"grams": 169,
+"kcalLow": 270,
+"kcalHigh": 470,
+"source": {
+"type": "fdc",
+"fdcId": 2706394,
+"description": "Steak tartare",
+"servingBasis": "typical FDC amount (169 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 216,
+"kcalServing": 365
+}
+},
+"beet_salad": {
+"name": "Beet salad",
+"serving": "side salad with cheese and dressing",
+"grams": 200,
+"kcalLow": 180,
+"kcalHigh": 350,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. Closest items are plain cooked vegetables, not a dressed salad."
+}
+},
+"beignets": {
+"name": "Beignets",
+"serving": "3 beignets (135 g)",
+"grams": 135,
+"kcalLow": 420,
+"kcalHigh": 730,
+"source": {
+"type": "fdc",
+"fdcId": 2708071,
+"description": "Beignet",
+"servingBasis": "3 beignets (135 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 417,
+"kcalServing": 563
+}
+},
+"bibimbap": {
+"name": "Bibimbap",
+"serving": "1 bowl (3 cups) (486 g)",
+"grams": 486,
+"kcalLow": 280,
+"kcalHigh": 480,
+"source": {
+"type": "fdc",
+"fdcId": 2708950,
+"description": "Bibimbap, Korean",
+"servingBasis": "1 bowl (3 cups) (486 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 76.0,
+"kcalServing": 369
+}
+},
+"bread_pudding": {
+"name": "Bread pudding",
+"serving": "1 cup (200 g)",
+"grams": 200,
+"kcalLow": 230,
+"kcalHigh": 410,
+"source": {
+"type": "fdc",
+"fdcId": 2705680,
+"description": "Pudding, bread",
+"servingBasis": "1 cup (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 156,
+"kcalServing": 312
+}
+},
+"breakfast_burrito": {
+"name": "Breakfast burrito",
+"serving": "1 item, any size (180 g)",
+"grams": 180,
+"kcalLow": 340,
+"kcalHigh": 580,
+"source": {
+"type": "fdc",
+"fdcId": 2707343,
+"description": "Egg burrito",
+"servingBasis": "1 item, any size (180 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 249,
+"kcalServing": 448
+}
+},
+"bruschetta": {
+"name": "Bruschetta",
+"serving": "3 slices (129 g)",
+"grams": 129,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2707652,
+"description": "Bruschetta",
+"servingBasis": "3 slices (129 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 171,
+"kcalServing": 221
+}
+},
+"caesar_salad": {
+"name": "Caesar salad",
+"serving": "2 cups salad + 2 tablespoons dressing (187 g)",
+"grams": 187,
+"kcalLow": 210,
+"kcalHigh": 370,
+"source": {
+"type": "composite estimate",
+"note": "FNDDS lists salad and dressing separately. Combined 2 cups 'Caesar salad, with romaine, no dressing' (FDC 2709591, 79 g/cup, 77 kcal/100 g) + 2 tablespoons 'Caesar dressing' (FDC 2710199, 14.7 g/tbsp, 542 kcal/100 g) ≈ 279 kcal."
+}
+},
+"cannoli": {
+"name": "Cannoli",
+"serving": "1 large cannoli",
+"grams": 110,
+"kcalLow": 300,
+"kcalHigh": 430,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"caprese_salad": {
+"name": "Caprese salad",
+"serving": "1 cup (160 g)",
+"grams": 160,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2705818,
+"description": "Mozzarella cheese, tomato, and basil, with oil and vinegar dressing",
+"servingBasis": "1 cup (160 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 139,
+"kcalServing": 222
+}
+},
+"carrot_cake": {
+"name": "Carrot cake",
+"serving": "1 piece/slice, any size (200 g)",
+"grams": 200,
+"kcalLow": 560,
+"kcalHigh": 970,
+"source": {
+"type": "fdc",
+"fdcId": 2707859,
+"description": "Cake or cupcake, carrot",
+"servingBasis": "1 piece/slice, any size (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 374,
+"kcalServing": 748
+}
+},
+"ceviche": {
+"name": "Ceviche",
+"serving": "1 cup (250 g)",
+"grams": 250,
+"kcalLow": 120,
+"kcalHigh": 200,
+"source": {
+"type": "fdc",
+"fdcId": 2706463,
+"description": "Ceviche",
+"servingBasis": "1 cup (250 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 63.0,
+"kcalServing": 158
+}
+},
+"cheesecake": {
+"name": "Cheesecake",
+"serving": "1 piece/slice, any size (175 g)",
+"grams": 175,
+"kcalLow": 520,
+"kcalHigh": 910,
+"source": {
+"type": "fdc",
+"fdcId": 2707861,
+"description": "Cheesecake, plain",
+"servingBasis": "1 piece/slice, any size (175 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 399,
+"kcalServing": 698
+}
+},
+"cheese_plate": {
+"name": "Cheese plate",
+"serving": "shared board, per person (cheese + crackers)",
+"grams": 100,
+"kcalLow": 350,
+"kcalHigh": 550,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has individual cheeses, not a mixed plate with crackers."
+}
+},
+"chicken_curry": {
+"name": "Chicken curry",
+"serving": "1.5 cups, no rice (360 g)",
+"grams": 360,
+"kcalLow": 290,
+"kcalHigh": 500,
+"source": {
+"type": "fdc",
+"fdcId": 2706437,
+"description": "Chicken curry",
+"servingBasis": "1.5 cups, no rice (360 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 107,
+"kcalServing": 385
+}
+},
+"chicken_quesadilla": {
+"name": "Chicken quesadilla",
+"serving": "1 full circle (140 g)",
+"grams": 140,
+"kcalLow": 300,
+"kcalHigh": 520,
+"source": {
+"type": "fdc",
+"fdcId": 2708593,
+"description": "Quesadilla, chicken",
+"servingBasis": "1 full circle (140 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 287,
+"kcalServing": 402
+}
+},
+"chicken_wings": {
+"name": "Chicken wings",
+"serving": "8 restaurant wings (280 g)",
+"grams": 280,
+"kcalLow": 550,
+"kcalHigh": 960,
+"source": {
+"type": "fdc",
+"fdcId": 2706059,
+"description": "Chicken wing, baked or broiled, from fast food / restaurant",
+"servingBasis": "8 restaurant wings (280 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 264,
+"kcalServing": 739
+}
+},
+"chocolate_cake": {
+"name": "Chocolate cake",
+"serving": "1 regular or small piece/slice, 2+ layer cake (175 g)",
+"grams": 175,
+"kcalLow": 450,
+"kcalHigh": 780,
+"source": {
+"type": "fdc",
+"fdcId": 2707866,
+"description": "Cake or cupcake, chocolate with chocolate icing, bakery",
+"servingBasis": "1 regular or small piece/slice, 2+ layer cake (175 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 345,
+"kcalServing": 604
+}
+},
+"chocolate_mousse": {
+"name": "Chocolate mousse",
+"serving": "1 cup (170 g)",
+"grams": 170,
+"kcalLow": 270,
+"kcalHigh": 470,
+"source": {
+"type": "fdc",
+"fdcId": 2705698,
+"description": "Mousse",
+"servingBasis": "1 cup (170 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 212,
+"kcalServing": 360
+}
+},
+"churros": {
+"name": "Churros",
+"serving": "3 churros (135 g)",
+"grams": 135,
+"kcalLow": 420,
+"kcalHigh": 740,
+"source": {
+"type": "fdc",
+"fdcId": 2708070,
+"description": "Churros",
+"servingBasis": "3 churros (135 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 419,
+"kcalServing": 566
+}
+},
+"clam_chowder": {
+"name": "Clam chowder",
+"serving": "1.5 cups, New England style (382 g)",
+"grams": 382,
+"kcalLow": 270,
+"kcalHigh": 460,
+"source": {
+"type": "fdc",
+"fdcId": 2707139,
+"description": "Soup, New England clam chowder",
+"servingBasis": "1.5 cups, New England style (382 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 93.0,
+"kcalServing": 356
+}
+},
+"club_sandwich": {
+"name": "Club sandwich",
+"serving": "1 regular or 6\" submarine (290 g)",
+"grams": 290,
+"kcalLow": 510,
+"kcalHigh": 880,
+"source": {
+"type": "fdc",
+"fdcId": 2706997,
+"description": "Club sandwich or sub, restaurant",
+"servingBasis": "1 regular or 6\" submarine (290 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 234,
+"kcalServing": 679
+}
+},
+"crab_cakes": {
+"name": "Crab cakes",
+"serving": "2 cakes",
+"grams": 200,
+"kcalLow": 350,
+"kcalHigh": 550,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has a crab cake sandwich (FDC 2707022), not cakes alone."
+}
+},
+"creme_brulee": {
+"name": "Crème brûlée",
+"serving": "one ramekin (about 130 g)",
+"grams": 130,
+"kcalLow": 150,
+"kcalHigh": 450,
+"source": {
+"type": "composite estimate",
+"note": "USDA FNDDS 2021-2023 'Creme brulee' (FDC 2705684, 147 kcal per 130 g) is a milk-based recipe; restaurant versions made with cream and yolks run much higher, so the upper end is an estimate."
+}
+},
+"croque_madame": {
+"name": "Croque madame",
+"serving": "1 sandwich with egg",
+"grams": 280,
+"kcalLow": 600,
+"kcalHigh": 850,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"cup_cakes": {
+"name": "Cupcake",
+"serving": "1 cupcake, any size (90 g)",
+"grams": 90,
+"kcalLow": 240,
+"kcalHigh": 410,
+"source": {
+"type": "fdc",
+"fdcId": 2707853,
+"description": "Cake or cupcake, NFS",
+"servingBasis": "1 cupcake, any size (90 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 352,
+"kcalServing": 317
+}
+},
+"deviled_eggs": {
+"name": "Deviled eggs",
+"serving": "2 eggs (4 halves) (60 g)",
+"grams": 60,
+"kcalLow": 90,
+"kcalHigh": 150,
+"source": {
+"type": "fdc",
+"fdcId": 2707181,
+"description": "Egg, deviled",
+"servingBasis": "2 eggs (4 halves) (60 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 198,
+"kcalServing": 119
+}
+},
+"donuts": {
+"name": "Donut",
+"serving": "1 doughnut (60 g)",
+"grams": 60,
+"kcalLow": 190,
+"kcalHigh": 330,
+"source": {
+"type": "fdc",
+"fdcId": 2708072,
+"description": "Doughnut, yeast type",
+"servingBasis": "1 doughnut (60 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 421,
+"kcalServing": 253
+}
+},
+"dumplings": {
+"name": "Dumplings",
+"serving": "8 steamed dumplings (200 g)",
+"grams": 200,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2708708,
+"description": "Wonton, dumpling or pot sticker, steamed",
+"servingBasis": "8 steamed dumplings (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 113,
+"kcalServing": 226
+}
+},
+"edamame": {
+"name": "Edamame",
+"serving": "1 cup (160 g)",
+"grams": 160,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2707436,
+"description": "Edamame, cooked",
+"servingBasis": "1 cup (160 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 140,
+"kcalServing": 224
+}
+},
+"eggs_benedict": {
+"name": "Eggs Benedict",
+"serving": "2 halves (310 g)",
+"grams": 310,
+"kcalLow": 670,
+"kcalHigh": 1160,
+"source": {
+"type": "fdc",
+"fdcId": 2707180,
+"description": "Egg, Benedict",
+"servingBasis": "2 halves (310 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 288,
+"kcalServing": 893
+}
+},
+"escargots": {
+"name": "Escargots",
+"serving": "6 snails in garlic butter",
+"grams": 90,
+"kcalLow": 200,
+"kcalHigh": 400,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS 'Escargot' (FDC 2706368) is the snails without the usual garlic butter."
+}
+},
+"falafel": {
+"name": "Falafel",
+"serving": "5 patties, no pita (85 g)",
+"grams": 85,
+"kcalLow": 330,
+"kcalHigh": 570,
+"source": {
+"type": "fdc",
+"fdcId": 2707408,
+"description": "Falafel",
+"servingBasis": "5 patties, no pita (85 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 514,
+"kcalServing": 437
+}
+},
+"filet_mignon": {
+"name": "Filet mignon",
+"serving": "1 regular (160 g)",
+"grams": 160,
+"kcalLow": 240,
+"kcalHigh": 410,
+"source": {
+"type": "fdc",
+"fdcId": 2705841,
+"description": "Beef, steak, tenderloin",
+"servingBasis": "1 regular (160 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 196,
+"kcalServing": 314
+}
+},
+"fish_and_chips": {
+"name": "Fish and chips",
+"serving": "1 fillet with chips",
+"grams": 450,
+"kcalLow": 900,
+"kcalHigh": 1300,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has fried fish and fries separately, not as one dish."
+}
+},
+"foie_gras": {
+"name": "Foie gras",
+"serving": "starter portion",
+"grams": 60,
+"kcalLow": 250,
+"kcalHigh": 350,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS 'Liver, paste or pate' is not foie gras."
+}
+},
+"french_fries": {
+"name": "French fries",
+"serving": "1 medium fast food order (145 g)",
+"grams": 145,
+"kcalLow": 310,
+"kcalHigh": 540,
+"source": {
+"type": "fdc",
+"fdcId": 2709462,
+"description": "Potato, french fries, restaurant",
+"servingBasis": "1 medium fast food order (145 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 289,
+"kcalServing": 419
+}
+},
+"french_onion_soup": {
+"name": "French onion soup",
+"serving": "1 individual container (440 g)",
+"grams": 440,
+"kcalLow": 360,
+"kcalHigh": 620,
+"source": {
+"type": "fdc",
+"fdcId": 2710108,
+"description": "Soup, French onion",
+"servingBasis": "1 individual container (440 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 108,
+"kcalServing": 475
+}
+},
+"french_toast": {
+"name": "French toast",
+"serving": "2 slices (130 g)",
+"grams": 130,
+"kcalLow": 270,
+"kcalHigh": 460,
+"source": {
+"type": "fdc",
+"fdcId": 2708331,
+"description": "French toast, NFS",
+"servingBasis": "2 slices (130 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 273,
+"kcalServing": 355
+}
+},
+"fried_calamari": {
+"name": "Fried calamari",
+"serving": "typical FDC amount (85 g)",
+"grams": 85,
+"kcalLow": 150,
+"kcalHigh": 260,
+"source": {
+"type": "fdc",
+"fdcId": 2706334,
+"description": "Calamari, fried",
+"servingBasis": "typical FDC amount (85 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 234,
+"kcalServing": 199
+}
+},
+"fried_rice": {
+"name": "Fried rice",
+"serving": "1.5 cups (297 g)",
+"grams": 297,
+"kcalLow": 390,
+"kcalHigh": 670,
+"source": {
+"type": "fdc",
+"fdcId": 2708952,
+"description": "Rice, fried, NFS",
+"servingBasis": "1.5 cups (297 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 174,
+"kcalServing": 517
+}
+},
+"frozen_yogurt": {
+"name": "Frozen yogurt",
+"serving": "1 cup (175 g)",
+"grams": 175,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2705451,
+"description": "Frozen yogurt, NFS",
+"servingBasis": "1 cup (175 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 127,
+"kcalServing": 222
+}
+},
+"garlic_bread": {
+"name": "Garlic bread",
+"serving": "2 medium slices (158 g)",
+"grams": 158,
+"kcalLow": 410,
+"kcalHigh": 720,
+"source": {
+"type": "fdc",
+"fdcId": 2707626,
+"description": "Garlic bread, NFS",
+"servingBasis": "2 medium slices (158 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 349,
+"kcalServing": 551
+}
+},
+"gnocchi": {
+"name": "Gnocchi",
+"serving": "1 plate (2 cups) (376 g)",
+"grams": 376,
+"kcalLow": 380,
+"kcalHigh": 660,
+"source": {
+"type": "fdc",
+"fdcId": 2708722,
+"description": "Gnocchi, potato",
+"servingBasis": "1 plate (2 cups) (376 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 135,
+"kcalServing": 508
+}
+},
+"greek_salad": {
+"name": "Greek salad",
+"serving": "main bowl with feta and dressing",
+"grams": 300,
+"kcalLow": 300,
+"kcalHigh": 500,
+"source": {
+"type": "composite estimate",
+"note": "FNDDS 'Greek Salad, no dressing' (FDC 2709830, 48 kcal/100 g) omits dressing. A dressed main bowl is estimated, not a single FDC serving."
+}
+},
+"grilled_cheese_sandwich": {
+"name": "Grilled cheese sandwich",
+"serving": "typical FDC amount (116 g)",
+"grams": 116,
+"kcalLow": 300,
+"kcalHigh": 520,
+"source": {
+"type": "fdc",
+"fdcId": 2705801,
+"description": "Grilled cheese sandwich, NFS",
+"servingBasis": "typical FDC amount (116 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 343,
+"kcalServing": 398
+}
+},
+"grilled_salmon": {
+"name": "Grilled salmon",
+"serving": "1 small/regular fillet (140 g)",
+"grams": 140,
+"kcalLow": 270,
+"kcalHigh": 470,
+"source": {
+"type": "fdc",
+"fdcId": 2706287,
+"description": "Fish, salmon, grilled",
+"servingBasis": "1 small/regular fillet (140 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 259,
+"kcalServing": 363
+}
+},
+"guacamole": {
+"name": "Guacamole",
+"serving": "typical FDC amount (60 g)",
+"grams": 60,
+"kcalLow": 70,
+"kcalHigh": 120,
+"source": {
+"type": "fdc",
+"fdcId": 2709307,
+"description": "Guacamole, NFS",
+"servingBasis": "typical FDC amount (60 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 155,
+"kcalServing": 93
+}
+},
+"gyoza": {
+"name": "Gyoza",
+"serving": "6 pan-fried dumplings (150 g)",
+"grams": 150,
+"kcalLow": 220,
+"kcalHigh": 370,
+"source": {
+"type": "fdc",
+"fdcId": 2708705,
+"description": "Wonton, dumpling or pot sticker, fried",
+"servingBasis": "6 pan-fried dumplings (150 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 192,
+"kcalServing": 288
+}
+},
+"hamburger": {
+"name": "Hamburger",
+"serving": "1 hamburger (145 g)",
+"grams": 145,
+"kcalLow": 310,
+"kcalHigh": 540,
+"source": {
+"type": "fdc",
+"fdcId": 2706920,
+"description": "Hamburger, NFS",
+"servingBasis": "1 hamburger (145 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 288,
+"kcalServing": 418
+}
+},
+"hot_and_sour_soup": {
+"name": "Hot and sour soup",
+"serving": "1 cup (245 g)",
+"grams": 245,
+"kcalLow": 70,
+"kcalHigh": 120,
+"source": {
+"type": "fdc",
+"fdcId": 2707136,
+"description": "Soup, hot and sour",
+"servingBasis": "1 cup (245 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 39.0,
+"kcalServing": 96
+}
+},
+"hot_dog": {
+"name": "Hot dog",
+"serving": "1 sandwich (102 g)",
+"grams": 102,
+"kcalLow": 230,
+"kcalHigh": 390,
+"source": {
+"type": "fdc",
+"fdcId": 2707056,
+"description": "Hot dog sandwich, NFS, on white bun",
+"servingBasis": "1 sandwich (102 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 296,
+"kcalServing": 302
+}
+},
+"huevos_rancheros": {
+"name": "Huevos rancheros",
+"serving": "typical FDC amount (236 g)",
+"grams": 236,
+"kcalLow": 210,
+"kcalHigh": 370,
+"source": {
+"type": "fdc",
+"fdcId": 2707191,
+"description": "Huevos rancheros",
+"servingBasis": "typical FDC amount (236 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 121,
+"kcalServing": 286
+}
+},
+"hummus": {
+"name": "Hummus",
+"serving": "typical FDC amount (60 g)",
+"grams": 60,
+"kcalLow": 110,
+"kcalHigh": 190,
+"source": {
+"type": "fdc",
+"fdcId": 2707402,
+"description": "Hummus, plain",
+"servingBasis": "typical FDC amount (60 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 243,
+"kcalServing": 146
+}
+},
+"ice_cream": {
+"name": "Ice cream",
+"serving": "2 scoops (240 g)",
+"grams": 240,
+"kcalLow": 400,
+"kcalHigh": 690,
+"source": {
+"type": "fdc",
+"fdcId": 2705629,
+"description": "Ice cream, NFS",
+"servingBasis": "2 scoops (240 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 221,
+"kcalServing": 530
+}
+},
+"lasagna": {
+"name": "Lasagna",
+"serving": "1 piece (1/6 of 8\" square, approx 2-1/2\" x 4\") (206 g)",
+"grams": 206,
+"kcalLow": 210,
+"kcalHigh": 370,
+"source": {
+"type": "fdc",
+"fdcId": 2708750,
+"description": "Lasagna with meat",
+"servingBasis": "1 piece (1/6 of 8\" square, approx 2-1/2\" x 4\") (206 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 139,
+"kcalServing": 286
+}
+},
+"lobster_bisque": {
+"name": "Lobster bisque",
+"serving": "1 bowl",
+"grams": 300,
+"kcalLow": 350,
+"kcalHigh": 550,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"lobster_roll_sandwich": {
+"name": "Lobster roll",
+"serving": "1 roll, no fries",
+"grams": 200,
+"kcalLow": 400,
+"kcalHigh": 600,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has lobster salad (FDC 2706825) but not the roll."
+}
+},
+"macaroni_and_cheese": {
+"name": "Macaroni and cheese",
+"serving": "1.5 cups, from restaurant (345 g)",
+"grams": 345,
+"kcalLow": 390,
+"kcalHigh": 680,
+"source": {
+"type": "fdc",
+"fdcId": 2708812,
+"description": "Macaroni or noodles with cheese, from restaurant",
+"servingBasis": "1.5 cups, from restaurant (345 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 151,
+"kcalServing": 521
+}
+},
+"macarons": {
+"name": "Macarons",
+"serving": "3 macarons",
+"grams": 50,
+"kcalLow": 200,
+"kcalHigh": 300,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. Closest FNDDS item is 'Cookie, macaroon' (coconut), not French macarons."
+}
+},
+"miso_soup": {
+"name": "Miso soup",
+"serving": "1 bowl",
+"grams": 240,
+"kcalLow": 40,
+"kcalHigh": 90,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has miso paste (FDC 2707439), not a prepared soup."
+}
+},
+"mussels": {
+"name": "Mussels",
+"serving": "about 1 lb in shell (3 cups meat/broth as listed) (405 g)",
+"grams": 405,
+"kcalLow": 330,
+"kcalHigh": 570,
+"source": {
+"type": "fdc",
+"fdcId": 2706350,
+"description": "Mussels",
+"servingBasis": "about 1 lb in shell (3 cups meat/broth as listed) (405 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 109,
+"kcalServing": 441
+}
+},
+"nachos": {
+"name": "Nachos",
+"serving": "1 order (250 g)",
+"grams": 250,
+"kcalLow": 500,
+"kcalHigh": 860,
+"source": {
+"type": "fdc",
+"fdcId": 2708576,
+"description": "Nachos, NFS",
+"servingBasis": "1 order (250 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 265,
+"kcalServing": 662
+}
+},
+"omelette": {
+"name": "Omelette",
+"serving": "3-egg omelet, fat not specified (165 g)",
+"grams": 165,
+"kcalLow": 230,
+"kcalHigh": 400,
+"source": {
+"type": "fdc",
+"fdcId": 2707198,
+"description": "Egg omelet or scrambled egg, NS as to fat",
+"servingBasis": "3-egg omelet, fat not specified (165 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 185,
+"kcalServing": 305
+}
+},
+"onion_rings": {
+"name": "Onion rings",
+"serving": "1 fast food order (120 g)",
+"grams": 120,
+"kcalLow": 320,
+"kcalHigh": 550,
+"source": {
+"type": "fdc",
+"fdcId": 2710055,
+"description": "Fried onion rings",
+"servingBasis": "1 fast food order (120 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 352,
+"kcalServing": 422
+}
+},
+"oysters": {
+"name": "Oysters",
+"serving": "6 raw oysters (90 g)",
+"grams": 90,
+"kcalLow": 30,
+"kcalHigh": 60,
+"source": {
+"type": "fdc",
+"fdcId": 2706351,
+"description": "Oysters, raw",
+"servingBasis": "6 raw oysters (90 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 51.0,
+"kcalServing": 46
+}
+},
+"pad_thai": {
+"name": "Pad thai",
+"serving": "typical FDC amount (200 g)",
+"grams": 200,
+"kcalLow": 230,
+"kcalHigh": 400,
+"source": {
+"type": "fdc",
+"fdcId": 2708804,
+"description": "Pad Thai, NFS",
+"servingBasis": "typical FDC amount (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 154,
+"kcalServing": 308
+}
+},
+"paella": {
+"name": "Paella",
+"serving": "typical FDC amount (300 g)",
+"grams": 300,
+"kcalLow": 380,
+"kcalHigh": 660,
+"source": {
+"type": "fdc",
+"fdcId": 2706723,
+"description": "Paella, NFS",
+"servingBasis": "typical FDC amount (300 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 169,
+"kcalServing": 507
+}
+},
+"pancakes": {
+"name": "Pancakes",
+"serving": "3 medium pancakes (syrup not included) (150 g)",
+"grams": 150,
+"kcalLow": 320,
+"kcalHigh": 550,
+"source": {
+"type": "fdc",
+"fdcId": 2708294,
+"description": "Pancakes, NFS",
+"servingBasis": "3 medium pancakes (syrup not included) (150 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 282,
+"kcalServing": 423
+}
+},
+"panna_cotta": {
+"name": "Panna cotta",
+"serving": "1 serving",
+"grams": 130,
+"kcalLow": 250,
+"kcalHigh": 400,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"peking_duck": {
+"name": "Peking duck",
+"serving": "4 pancakes with duck and sauce",
+"grams": 200,
+"kcalLow": 450,
+"kcalHigh": 700,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"pho": {
+"name": "Pho",
+"serving": "1 large bowl (2.5 cups) (612 g)",
+"grams": 612,
+"kcalLow": 350,
+"kcalHigh": 610,
+"source": {
+"type": "fdc",
+"fdcId": 2707124,
+"description": "Soup, pho, with meat",
+"servingBasis": "1 large bowl (2.5 cups) (612 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 77.0,
+"kcalServing": 472
+}
+},
+"pizza": {
+"name": "Pizza",
+"serving": "2 slices, medium restaurant cheese pizza (172 g)",
+"grams": 172,
+"kcalLow": 340,
+"kcalHigh": 590,
+"source": {
+"type": "fdc",
+"fdcId": 2708616,
+"description": "Pizza, cheese, from restaurant or fast food, medium crust",
+"servingBasis": "2 slices, medium restaurant cheese pizza (172 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 266,
+"kcalServing": 458
+}
+},
+"pork_chop": {
+"name": "Pork chop",
+"serving": "typical FDC amount (120 g)",
+"grams": 120,
+"kcalLow": 160,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2705866,
+"description": "Pork, chop, NS as to fat eaten",
+"servingBasis": "typical FDC amount (120 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 183,
+"kcalServing": 220
+}
+},
+"poutine": {
+"name": "Poutine",
+"serving": "1 regular serving",
+"grams": 350,
+"kcalLow": 700,
+"kcalHigh": 1000,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"prime_rib": {
+"name": "Prime rib",
+"serving": "12 oz cut",
+"grams": 340,
+"kcalLow": 900,
+"kcalHigh": 1300,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has generic 'Beef, roast' (FDC 2705847), not a prime-rib cut."
+}
+},
+"pulled_pork_sandwich": {
+"name": "Pulled pork sandwich",
+"serving": "1 regular sandwich (180 g)",
+"grams": 180,
+"kcalLow": 320,
+"kcalHigh": 560,
+"source": {
+"type": "fdc",
+"fdcId": 2706882,
+"description": "Barbecue sandwich, NFS",
+"servingBasis": "1 regular sandwich (180 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 238,
+"kcalServing": 428
+}
+},
+"ramen": {
+"name": "Ramen",
+"serving": "1 restaurant bowl (2.5 cups) (612 g)",
+"grams": 612,
+"kcalLow": 580,
+"kcalHigh": 1010,
+"source": {
+"type": "fdc",
+"fdcId": 2709153,
+"description": "Ramen bowl, NFS",
+"servingBasis": "1 restaurant bowl (2.5 cups) (612 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 127,
+"kcalServing": 778
+}
+},
+"ravioli": {
+"name": "Ravioli",
+"serving": "1 cup (250 g)",
+"grams": 250,
+"kcalLow": 260,
+"kcalHigh": 450,
+"source": {
+"type": "fdc",
+"fdcId": 2708770,
+"description": "Ravioli, cheese-filled, with meat sauce",
+"servingBasis": "1 cup (250 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 137,
+"kcalServing": 342
+}
+},
+"red_velvet_cake": {
+"name": "Red velvet cake",
+"serving": "1 piece/slice, any size (200 g)",
+"grams": 200,
+"kcalLow": 530,
+"kcalHigh": 920,
+"source": {
+"type": "fdc",
+"fdcId": 2707884,
+"description": "Cake or cupcake, red velvet",
+"servingBasis": "1 piece/slice, any size (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 355,
+"kcalServing": 710
+}
+},
+"risotto": {
+"name": "Risotto",
+"serving": "1 plate",
+"grams": 350,
+"kcalLow": 450,
+"kcalHigh": 700,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"samosa": {
+"name": "Samosa",
+"serving": "2 regular samosas (200 g)",
+"grams": 200,
+"kcalLow": 460,
+"kcalHigh": 810,
+"source": {
+"type": "fdc",
+"fdcId": 2708730,
+"description": "Samosa",
+"servingBasis": "2 regular samosas (200 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 310,
+"kcalServing": 620
+}
+},
+"sashimi": {
+"name": "Sashimi",
+"serving": "typical FDC amount (85 g)",
+"grams": 85,
+"kcalLow": 70,
+"kcalHigh": 120,
+"source": {
+"type": "fdc",
+"fdcId": 2706308,
+"description": "Fish, tuna, raw",
+"servingBasis": "typical FDC amount (85 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 109,
+"kcalServing": 93
+}
+},
+"scallops": {
+"name": "Scallops",
+"serving": "6 baked or broiled scallops (90 g)",
+"grams": 90,
+"kcalLow": 90,
+"kcalHigh": 150,
+"source": {
+"type": "fdc",
+"fdcId": 2706356,
+"description": "Scallops, baked or broiled",
+"servingBasis": "6 baked or broiled scallops (90 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 126,
+"kcalServing": 113
+}
+},
+"seaweed_salad": {
+"name": "Seaweed salad",
+"serving": "1/2 cup",
+"grams": 100,
+"kcalLow": 70,
+"kcalHigh": 150,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"shrimp_and_grits": {
+"name": "Shrimp and grits",
+"serving": "1 bowl",
+"grams": 400,
+"kcalLow": 550,
+"kcalHigh": 850,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has grits and shrimp separately."
+}
+},
+"spaghetti_bolognese": {
+"name": "Spaghetti bolognese",
+"serving": "1 plate (2 cups pasta with tomato sauce, cheese and meat) (500 g)",
+"grams": 500,
+"kcalLow": 550,
+"kcalHigh": 960,
+"source": {
+"type": "fdc",
+"fdcId": 2708825,
+"description": "Pasta with tomato-based sauce, cheese and meat",
+"servingBasis": "1 plate (2 cups pasta with tomato sauce, cheese and meat) (500 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 147,
+"kcalServing": 735
+}
+},
+"spaghetti_carbonara": {
+"name": "Spaghetti carbonara",
+"serving": "1 plate",
+"grams": 350,
+"kcalLow": 650,
+"kcalHigh": 1000,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"spring_rolls": {
+"name": "Spring rolls",
+"serving": "3 egg rolls with beef and/or pork (closest FNDDS item; not rice-paper rolls) (192 g)",
+"grams": 192,
+"kcalLow": 390,
+"kcalHigh": 680,
+"source": {
+"type": "fdc",
+"fdcId": 2708702,
+"description": "Egg roll, with beef and/or pork",
+"servingBasis": "3 egg rolls with beef and/or pork (closest FNDDS item; not rice-paper rolls) (192 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 272,
+"kcalServing": 522
+}
+},
+"steak": {
+"name": "Steak",
+"serving": "1 regular (160 g)",
+"grams": 160,
+"kcalLow": 270,
+"kcalHigh": 480,
+"source": {
+"type": "fdc",
+"fdcId": 2705824,
+"description": "Beef, steak, NFS",
+"servingBasis": "1 regular (160 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 229,
+"kcalServing": 366
+}
+},
+"strawberry_shortcake": {
+"name": "Strawberry shortcake",
+"serving": "1 piece/slice, any size (175 g)",
+"grams": 175,
+"kcalLow": 280,
+"kcalHigh": 490,
+"source": {
+"type": "fdc",
+"fdcId": 2707896,
+"description": "Cake, strawberry shortcake",
+"servingBasis": "1 piece/slice, any size (175 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 214,
+"kcalServing": 374
+}
+},
+"sushi": {
+"name": "Sushi",
+"serving": "1 roll (8 pieces) (240 g)",
+"grams": 240,
+"kcalLow": 170,
+"kcalHigh": 290,
+"source": {
+"type": "fdc",
+"fdcId": 2708959,
+"description": "Sushi, NFS",
+"servingBasis": "1 roll (8 pieces) (240 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 94.0,
+"kcalServing": 226
+}
+},
+"tacos": {
+"name": "Tacos",
+"serving": "3 regular tacos (315 g)",
+"grams": 315,
+"kcalLow": 580,
+"kcalHigh": 1010,
+"source": {
+"type": "fdc",
+"fdcId": 2708514,
+"description": "Taco, NFS",
+"servingBasis": "3 regular tacos (315 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 246,
+"kcalServing": 775
+}
+},
+"takoyaki": {
+"name": "Takoyaki",
+"serving": "6 balls with sauce",
+"grams": 150,
+"kcalLow": 250,
+"kcalHigh": 400,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023."
+}
+},
+"tiramisu": {
+"name": "Tiramisu",
+"serving": "1 piece (175 g)",
+"grams": 175,
+"kcalLow": 460,
+"kcalHigh": 800,
+"source": {
+"type": "fdc",
+"fdcId": 2705702,
+"description": "Tiramisu",
+"servingBasis": "1 piece (175 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 353,
+"kcalServing": 618
+}
+},
+"tuna_tartare": {
+"name": "Tuna tartare",
+"serving": "starter portion",
+"grams": 120,
+"kcalLow": 180,
+"kcalHigh": 320,
+"source": {
+"type": "composite estimate",
+"note": "No close meal-level match in USDA FNDDS 2021-2023. FNDDS has raw tuna (FDC 2706308) but not tartare."
+}
+},
+"waffles": {
+"name": "Waffles",
+"serving": "1 thick / Belgian waffle (135 g)",
+"grams": 135,
+"kcalLow": 310,
+"kcalHigh": 540,
+"source": {
+"type": "fdc",
+"fdcId": 2708312,
+"description": "Waffle, NFS",
+"servingBasis": "1 thick / Belgian waffle (135 g)",
+"dataset": "FNDDS 2021-2023 (FoodData Central survey foods, 2024-10-31 release)",
+"kcalPer100g": 309,
+"kcalServing": 417
+}
+}
+}
+}
