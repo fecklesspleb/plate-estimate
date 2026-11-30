@@ -9,6 +9,7 @@
 <meta name="description" content="Snap a meal photo and get a rough calorie range. The AI runs in your browser, so the photo never leaves your device. No sign-up. Estimates only, not nutrition advice.">
 <link rel="canonical" href="https://fecklesspleb.github.io/plate-estimate/">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 <script src="assets/config.js"></script>
 <script type="module" src="assets/app.js"></script>
 </head>
@@ -91,7 +92,7 @@
       <li>The first scan downloads a small image model (about 34 MB) from this site. After that your browser usually keeps it.</li>
       <li>The model guesses which of 101 common dishes is in the photo. Mixed or unknown plates are forced to the nearest of those 101 labels; if it isn't sure, you can pick the dish yourself. In the model author's test on the Food-101 test set, its first guess was right about 87% of the time. Your photos may differ.</li>
       <li>The calorie range is an estimate around a typical serving, scaled by the portion you choose. Where we found a match in USDA FoodData Central (FNDDS 2021–2023, public domain), that serving is the starting point; otherwise it is a composite estimate. Plate Estimate is not affiliated with USDA. Restaurant and home recipes vary a lot.</li>
-      <li>No ads, no cookies, no account, no fingerprinting. Optional anonymous counts of free scans and Pro-button clicks (the event name only, no photos or personal data) are off until a counter is configured. See <a href="privacy.html">Privacy</a>.</li>
+      <li>No ads, no cookies, no account, no fingerprinting. Each free photo scan and each Pro-button click sends one ping to GoatCounter (the event name only; no photos, dish names, keys, or other personal data). See <a href="privacy.html">Privacy</a>.</li>
     </ul>
   </section>
 </main>
