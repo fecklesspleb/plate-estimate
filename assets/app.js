@@ -29,9 +29,10 @@ async function init() {
     const a = ev.target.closest && ev.target.closest("a.buy");
     if (a) core.pingCounter(COUNTER, core.COUNTER_EVENTS.proClick);
   }, true);
-  if (cfg.gumroadUrl) for (const a of document.querySelectorAll("a.buy")) { a.href = cfg.gumroadUrl; a.hidden = false; }
-  $("soon").hidden = !!(cfg.gumroadUrl && cfg.productId);
-  $("licform").hidden = !(cfg.gumroadUrl && cfg.productId);
+  const live = core.gumroadIsLive(cfg.gumroadUrl);
+  if (live) for (const a of document.querySelectorAll("a.buy")) { a.href = cfg.gumroadUrl; a.hidden = false; }
+  $("soon").hidden = !!(live && cfg.productId);
+  $("licform").hidden = !(live && cfg.productId);
   refreshPlan(); renderLog(); render();
 }
 

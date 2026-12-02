@@ -42,6 +42,12 @@ export function softmaxTopK(logits, k = 3) {
   return ex.map((v, i) => ({ index: i, p: v / sum })).sort((a, b) => b.p - a.p).slice(0, k);
 }
 
+// Buy buttons stay hidden unless the URL is a real http(s) link and does not contain "TODO"
+// (same rule as the converter's GUMROAD_URL gating).
+export function gumroadIsLive(url) {
+  return !!(url && /^https?:\/\//i.test(url) && !/TODO/i.test(url));
+}
+
 // Gumroad POST /v2/licenses/verify response -> { ok, reason }.
 export function checkLicenseResponse(json) {
   if (!json || json.success !== true || !json.purchase) return { ok: false, reason: "invalid" };
