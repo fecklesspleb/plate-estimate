@@ -12,6 +12,18 @@ Third-party components shipped with Plate Estimate
    License: Apache License 2.0 (model card). Full text: model/LICENSE-Apache-2.0.txt
    Modification: the file is split byte-for-byte into model/model_q8.onnx.part0 and .part1
    (concatenate to restore the original; hashes in model/manifest.json). Model card copy: model/MODEL_CARD.md
-   Base model: facebook/convnext-tiny-224. Training data: Food-101 (ETH Zurich).
+   Base model: facebook/convnext-tiny-224.
+
+   Training data: Food-101 (Bossard, Guillaumin, and Van Gool, ETH Zurich, ECCV 2014).
+   Dataset notice (from the dataset authors): The Food-101 data set consists of
+   images from Foodspotting which are not property of the Federal Institute of
+   Technology Zurich (ETHZ). Any use beyond scientific fair use must be negociated
+   with the respective picture owners according to the Foodspotting terms of use
+   (http://www.foodspotting.com/terms/). Dataset homepage:
+   https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/
+   This project does not ship or display Food-101 photos. The Apache License 2.0
+   credit above applies to the model weights as published by the model author; it
+   does not cover the Food-101 training images, whose rights remain with the
+   picture owners.
 
 Calorie ranges in data/dishes.json are original estimates written for this project (not copied from a database).
